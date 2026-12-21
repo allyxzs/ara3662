@@ -1,0 +1,10 @@
+name: ara3662
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Parks & Protected Areas Bearing & Waypoint Calculator — works bearings for park circuits from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3662, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3662:
+    main: src/main.cr
