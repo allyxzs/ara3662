@@ -1,0 +1,33 @@
+{
+ "n": 3662,
+ "name": "Parks & Protected Areas Bearing & Waypoint Calculator",
+ "function": "works bearings for park circuits from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#65a30d",
+ "layout": "bench",
+ "port": 36620,
+ "defaults": [
+  8.0,
+  6.0,
+  15.0,
+  0.75
+ ],
+ "result": [
+  10.0,
+  36.87,
+  21.87,
+  13333.33
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#65a30d\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#65a30d\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#65a30d\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
